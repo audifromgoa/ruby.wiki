@@ -1,11 +1,11 @@
 ## Basic commands for Git
 
-- git pull origin master
+- _git pull_ origin master
   - sync the local repository
-- git push origin master
+- _git push_ origin master
   - pushing the remote repository
-- git add
+- _git add_
   -  adding new element
-- git clone
-- git commit -v
+- _git clone_
+- _git commit_ -v
   - commit the code in local repository with details in the initial editor to remind what the changes are

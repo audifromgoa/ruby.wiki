@@ -21,8 +21,6 @@
 - i = insert
 - o = open a new line
 - O = open a line above where you are
-- :update = update our file
-- :write = force a write
 - b = beginning of word
 - e = end of word
 - w = next word object
@@ -37,4 +35,11 @@
 - V = visually select line
 - v = visually select
 - control-v = visual block selection
+
+## Writing and exiting vim
+
+- q = quit
+- q! = quit without check for save/changes
+- :update = update our file
+- :write = force a write
 

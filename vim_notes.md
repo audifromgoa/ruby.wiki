@@ -2,6 +2,8 @@
 
 ## Basic keys
 
+Remember that vim commands are often mnemonic, so 'u' for 'u'ndo, etc.
+
 - esc key is the same as control-\[ but this means you don't have to leave home row
 - dd = delete line
 - gg = top of file
@@ -35,6 +37,10 @@
 - V = visually select line
 - v = visually select
 - control-v = visual block selection
+- ^ goes to the beginning of the line, to the first none-whitespace
+  character
+- $ goes to the end of the line
+- 0 goes to the beginning of the line absolutely
 
 ## Writing and exiting vim
 
@@ -43,3 +49,6 @@
 - :update = update our file
 - :write = force a write
 
+## Tutorial available
+
+Use vimtutor at the command line, an interactive tutorial.

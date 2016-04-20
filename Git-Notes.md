@@ -12,13 +12,13 @@
 
 ## Some aliases in bash
 
-- gfo='git fetch origin'
-- gl='git log'
-- glgga='git log --graph --decorate --all'
-- gpo='git pull origin $1'
-- gpom='git pull origin master'
-- grep='grep  --color=auto --exclude-dir={.bzr,CVS,.git,.hg,.svn}'
-- grso='git remote show origin'
+- `gfo='git fetch origin'`
+- `gl='git log'`
+- `glgga='git log --graph --decorate --all'`
+- `gpo='git pull origin $1'`
+- `gpom='git pull origin master'`
+- `grep='grep  --color=auto --exclude-dir={.bzr,CVS,.git,.hg,.svn}'`
+- `grso='git remote show origin'`
 
 ## Some aliases in gitconfig file
 

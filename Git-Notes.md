@@ -55,21 +55,21 @@
 
 Generally we will want to do this cycle over and over again.
 
-* git branch 
+- git branch
 That will show what branch we are on, we need to know this to know where
 we are and what we are doing
 
-* git pull origin <branch name>
+- git pull origin <branch name>
 
 We will want to pull the branch that we are on from the repository.
 
-* make your changes
+- make your changes
 
 Of course we want to do some work
 
-* git add <your changes>
-* git commit -v
+- git add <your changes>
+- git commit -v
 You want to commit your work
-* git push origin <branch you are on>
+- git push origin <branch you are on>
 Of course you want to share your work
 

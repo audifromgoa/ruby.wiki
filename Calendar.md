@@ -19,7 +19,9 @@ Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa
     - Repository should have most work done on branches, but Master is
       now reset to basic start, prepopulated with the skeleton
     - OriginTake is the old 'master'
-  -  First week started
+  - First week started and completed for review of exercises.
+  - Start first week challenges, and get the challenges ready for review.
+  - Start second week exercises, tomorrow we will review
 
 ### 13 May
 

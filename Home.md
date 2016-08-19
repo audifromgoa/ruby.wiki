@@ -7,6 +7,7 @@ learn so you can do the things you need to learn, aka 'Yak Shaving'"
 
 * [[Vim Notes]]
 * [[Git Notes]]
+* [[Ruby]]
 * [[Calendar]]
 
 ## The Ruby Tools
